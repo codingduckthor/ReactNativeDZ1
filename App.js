@@ -2,7 +2,7 @@ import { View, Text, TextInput, Button, StyleSheet } from "react-native";
 import { useState } from "react";
 
 export default function App() {
-  const [screen, setScreen] = useState("home"); // home | counter
+  const [screen, setScreen] = useState("home");
   const [name, setName] = useState("");
   const [count, setCount] = useState(0);
 
@@ -29,11 +29,11 @@ export default function App() {
   if (screen === "counter") {
     return (
       <View style={styles.container}>
-        <Text style={styles.title}>Привет, {name}! 👋</Text>
+        <Text style={styles.title}>Привет, {name}!</Text>
         <Text style={styles.counter}>Счётчик: {count}</Text>
         <Button title="+1" onPress={() => setCount(count + 1)} />
         <Button title="-1" onPress={() => setCount(count - 1)} />
-        <Button title="reset" onPress={() => setCount(0)} />
+        <Button title="сброс" onPress={() => setCount(0)} />
         <View style={{ marginTop: 10 }}>
           <Button title="Назад" onPress={() => setScreen("home")} />
         </View>
